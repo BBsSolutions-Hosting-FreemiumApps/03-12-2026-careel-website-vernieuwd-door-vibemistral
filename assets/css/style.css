@@ -219,7 +219,7 @@ a {
     display: inline-flex;
     align-items: center;
     padding: 12.24px 20.4px;
-    background-color: var(--color-text);
+    background-color: var(--color-primary);
     color: white;
     border-radius: var(--radius-full);
     font-weight: 700;
@@ -228,7 +228,7 @@ a {
 }
 
 .nav-link:hover {
-    background-color: #333;
+    background-color: var(--color-primary-dark);
 }
 
 /* Desktop Controls */
@@ -244,7 +244,7 @@ a {
     align-items: center;
     gap: var(--spacing-sm);
     padding: 0.375rem 0.75rem;
-    background-color: white;
+    background-color: var(--color-bg-tertiary);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-full);
     cursor: pointer;
@@ -252,7 +252,7 @@ a {
 }
 
 .theme-toggle:hover {
-    background-color: #f5f5f5;
+    background-color: var(--color-bg-secondary);
 }
 
 .theme-text {
@@ -267,7 +267,7 @@ a {
     position: relative;
     width: 32px;
     height: 20px;
-    background-color: var(--color-text);
+    background-color: var(--color-primary);
     border-radius: var(--radius-full);
 }
 
@@ -301,7 +301,7 @@ a {
     align-items: center;
     gap: 0.375rem;
     padding: 0.375rem 0.75rem;
-    background-color: white;
+    background-color: var(--color-bg-tertiary);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-full);
     cursor: pointer;
@@ -309,7 +309,7 @@ a {
 }
 
 .lang-btn:hover:not(.active) {
-    background-color: #f2f2f2;
+    background-color: var(--color-bg-secondary);
 }
 
 .lang-btn.active {
@@ -369,7 +369,8 @@ a {
     max-height: 0;
     overflow: hidden;
     transition: max-height var(--transition-slow);
-    background-color: var(--color-text);
+    background-color: var(--color-bg-secondary);
+    border-top: 1px solid var(--color-border);
 }
 
 .mobile-menu[aria-hidden="false"] {
@@ -381,20 +382,20 @@ a {
     flex-direction: column;
     gap: var(--spacing-md);
     padding: var(--spacing-xl) var(--spacing-lg);
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: none;
 }
 
 .mobile-nav-link {
     font-family: var(--font-family);
     font-weight: 700;
     font-size: 16px;
-    color: white;
+    color: var(--color-text);
     padding: var(--spacing-sm) 0;
     transition: color var(--transition-fast);
 }
 
 .mobile-nav-link:hover {
-    color: #7fd5a4;
+    color: var(--color-primary);
 }
 
 .mobile-controls {
@@ -736,13 +737,13 @@ a {
     gap: var(--spacing-sm);
     justify-content: center;
     padding: var(--spacing-md);
-    background-color: white;
+    background-color: var(--color-bg-tertiary);
     border-radius: var(--radius-2xl);
 }
 
 .footer-nav-link {
     padding: 12.24px 20.4px;
-    background-color: var(--color-text);
+    background-color: var(--color-primary);
     color: white;
     border-radius: var(--radius-full);
     font-family: var(--font-family);
@@ -752,7 +753,7 @@ a {
 }
 
 .footer-nav-link:hover {
-    background-color: #333;
+    background-color: var(--color-primary-dark);
 }
 
 .footer-copyright {
